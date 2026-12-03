@@ -4,7 +4,7 @@
 
 **Custom Japan itineraries from your own AI assistant — a professional planner's system, distilled into files.**
 
-![Price](https://img.shields.io/badge/Price-%2429.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-33%20files%20%C2%B7%2030%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
+![Price](https://img.shields.io/badge/Price-%2429.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-35%20files%20%C2%B7%2030%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
 
 </div>
 
@@ -27,6 +27,7 @@ Generic AI Japan itineraries hallucinate restaurants, recommend rail passes with
 - **Booking windows worked backwards**: Ghibli Museum, Shibuya Sky, teamLab, Pokémon Café — every release date, converted to your timezone, with a fallback if you miss it
 - **Small-inventory backup rule**: a tiny famous ryokan is never the only plan for its night; a large-inventory backup that keeps the core experience is always named
 - **Last-minute mode**: traveling within a month? It switches to leftover-seat checks, cancellations to watch for and same-tier alternatives
+- **Plans change? It re-plans, not just swaps**: drop a sight or switch a city and it recalculates door-to-door transport, whether your base should move, the meals around the change and the whole-trip budget — and shows you the impact before reissuing the PDF
 - **A budget summary and a pre-trip checklist** close every itinerary — four cost categories, and the bookings in the order they sell out
 
 ## Coverage
@@ -39,11 +40,11 @@ A complete worked example — 7 days, Tokyo · Hakone · Kyoto · Osaka, relaxed
 
 - [Sample Itinerary (PDF)](Sample-Itinerary-Tokyo-Hakone-Kyoto-Osaka.pdf)
 
-Every delivery is a designed PDF like this one: cover, daily photos (commercially licensed images with attribution), budget summary and verification checklist.
+Complete itineraries are delivered as a designed PDF like this one: cover, daily photos (commercially licensed images with attribution), budget summary and verification checklist.
 
 ## How it works
 
-1. Buy and download the zip from Gumroad (33 Markdown files).
+1. Buy and download the zip from Gumroad (35 Markdown files, v5.1).
 2. Load the files into your AI assistant as project knowledge / context (instructions for ChatGPT, Claude and Gemini are included in the pack's SKILL.md workflow).
 3. Answer its questions about dates, pace and interests — and get your itinerary PDF.
 
