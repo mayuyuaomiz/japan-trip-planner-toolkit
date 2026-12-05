@@ -4,7 +4,7 @@
 
 **Custom Japan itineraries from your own AI assistant — a professional planner's system, distilled into files.**
 
-![Price](https://img.shields.io/badge/Price-%2419.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-36%20files%20%C2%B7%2031%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
+![Price](https://img.shields.io/badge/Price-%2419.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-48%20files%20%C2%B7%2043%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
 
 </div>
 
@@ -32,7 +32,7 @@ Generic AI Japan itineraries hallucinate restaurants, recommend rail passes with
 
 ## Coverage
 
-31 deep libraries: 14 regional guides (Tokyo, Kyoto, Osaka, Hakone & Mt Fuji, Hokkaido, Kyushu, Okinawa, Tohoku, Hokuriku, Shikoku, Setouchi & San'in and more — including lesser-known regions most guides skip) and 15 photo-spot libraries, plus traveller templates. Honest gaps: eastern Hokkaido is covered at anchor level, and Kagoshima's outlying islands are out of scope.
+43 libraries: 18 regional guides (Tokyo, Kyoto, Osaka, Hakone, the Fuji Five Lakes, the Izu Peninsula, Nagoya & Ise, Koyasan & Himeji, Hokkaido, Kyushu, Okinawa, Tohoku, Hokuriku, Shikoku, Setouchi & San'in and more, including lesser-known regions most guides skip), 15 photo-spot libraries, and 10 topical guides covering skiing, sake, museums & architecture, hands-on experiences, a ryokan guide for first-timers, hotel room types, onsen & tattoos, fireworks festivals, accessibility and traveller templates. Honest gaps: eastern Hokkaido is covered at anchor level, and Kagoshima's outlying islands are out of scope.
 
 ## Sample
 
@@ -44,9 +44,28 @@ Complete itineraries are delivered as a designed PDF like this one: cover, daily
 
 ## How it works
 
-1. Buy and download the zip from Gumroad (36 Markdown files, v5.1.1).
+1. Buy and download the zip from Gumroad (48 Markdown files, v5.3.2).
 2. Load the files into your AI assistant as project knowledge / context (instructions for ChatGPT, Claude and Gemini are included in the pack's SKILL.md workflow).
 3. Answer its questions about dates, pace and interests — and get your itinerary PDF.
+
+## FAQ
+
+Ticket prices and sale dates below are as checked in December 2026.
+
+**Is the JR Pass worth it for a Tokyo–Kyoto–Osaka trip?**
+For the classic Tokyo to Kyoto to Osaka run, usually not. Bought separately, the trains on that route come to about ¥30,720, well under the ¥50,000 a 7-day nationwide JR Pass costs. The toolkit does this sum on your actual route first, and only tells you to buy a pass when the pass wins.
+
+**How do I actually get Ghibli Museum tickets?**
+Tickets for the whole of the following month go on sale at 10:00 JST on the 10th, through the Lawson Ticket English site. There are no door sales, and weekend dates can sell out within minutes, so be logged in before the sale opens. The toolkit builds your plan around the date you secure.
+
+**What does a "semi-double" room actually mean?**
+A semi-double is a double room in name, with a bed about 120 cm wide, closer to a stretched single than a true double. Two adults can sleep in it, but snugly. The toolkit checks actual bed width, not the room label, before it puts two people in any room.
+
+**Is a 3.5 on Tabelog good?**
+Yes. Tabelog scores run strict, because the people voting are mostly Japanese regulars, and 3.5 already puts a place in good territory. The toolkit reads the score together with the signals around it: a Hyakumeiten badge, given to the strongest shops in each category, and the number of reviews behind the score.
+
+**How is this different from just asking free ChatGPT?**
+Free ChatGPT plans from memory, and memory invents restaurants, misprices passes and misses release dates. This toolkit gives your assistant a library of checked local facts and a planner's method to work from: routes in a sane order, costs added up, scarce tickets booked first.
 
 ## Notes
 
