@@ -4,7 +4,7 @@
 
 **Custom Japan itineraries from your own AI assistant — a professional planner's system, distilled into files.**
 
-![Price](https://img.shields.io/badge/Price-%2419.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-35%20files%20%C2%B7%2030%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
+![Price](https://img.shields.io/badge/Price-%2419.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-36%20files%20%C2%B7%2031%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
 
 </div>
 
@@ -32,7 +32,7 @@ Generic AI Japan itineraries hallucinate restaurants, recommend rail passes with
 
 ## Coverage
 
-30 deep libraries: 14 regional guides (Tokyo, Kyoto, Osaka, Hakone & Mt Fuji, Hokkaido, Kyushu, Okinawa, Tohoku, Hokuriku, Shikoku, Setouchi & San'in and more — including lesser-known regions most guides skip) and 15 photo-spot libraries, plus traveller templates. Honest gaps: eastern Hokkaido is covered at anchor level, and Kagoshima's outlying islands are out of scope.
+31 deep libraries: 14 regional guides (Tokyo, Kyoto, Osaka, Hakone & Mt Fuji, Hokkaido, Kyushu, Okinawa, Tohoku, Hokuriku, Shikoku, Setouchi & San'in and more — including lesser-known regions most guides skip) and 15 photo-spot libraries, plus traveller templates. Honest gaps: eastern Hokkaido is covered at anchor level, and Kagoshima's outlying islands are out of scope.
 
 ## Sample
 
@@ -44,7 +44,7 @@ Complete itineraries are delivered as a designed PDF like this one: cover, daily
 
 ## How it works
 
-1. Buy and download the zip from Gumroad (35 Markdown files, v5.1).
+1. Buy and download the zip from Gumroad (36 Markdown files, v5.1).
 2. Load the files into your AI assistant as project knowledge / context (instructions for ChatGPT, Claude and Gemini are included in the pack's SKILL.md workflow).
 3. Answer its questions about dates, pace and interests — and get your itinerary PDF.
 
