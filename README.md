@@ -4,14 +4,14 @@
 
 **Custom Japan itineraries from your own AI assistant — a professional planner's system, distilled into files.**
 
-![Price](https://img.shields.io/badge/Price-%2429.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-35%20files%20%C2%B7%2030%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
+![Price](https://img.shields.io/badge/Price-%2419.90%20one--time-A63D2A) ![Contents](https://img.shields.io/badge/Contents-35%20files%20%C2%B7%2030%20libraries-3A3A3A) ![Delivery](https://img.shields.io/badge/Delivery-Designed%20PDF%20itineraries-3A3A3A) ![Scope](https://img.shields.io/badge/Scope-Planning%20only-555555)
 
 </div>
 
 Written by a professional Japan trip planner. This toolkit turns your AI assistant (ChatGPT, Claude, Gemini…) into a Japan specialist: tell it your dates, party, pace and interests, and it produces a day-by-day itinerary you can actually follow — as a designed PDF with a cover and daily photos.
 
 **Buy it on Gumroad**: https://japantripplanner.gumroad.com/l/japan-trip-planner-toolkit
-Launch offer: code **LAUNCH20** = 20% off (first 50 buyers). All sales are final — a free sample itinerary is linked below so you can check the format first.
+Offer: code **NEXT10** = 10% off. All sales are final — a free sample itinerary is linked below so you can check the format first.
 
 <p align="center"><img src="image.jpg" width="85%" alt="Lake Ashi and Mt Fuji, Hakone"></p>
 
