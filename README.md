@@ -32,7 +32,7 @@ Generic AI Japan itineraries hallucinate restaurants, recommend rail passes with
 
 ## Coverage
 
-43 libraries: 18 regional guides (Tokyo, Kyoto, Osaka, Hakone, the Fuji Five Lakes, the Izu Peninsula, Nagoya & Ise, Koyasan & Himeji, Hokkaido, Kyushu, Okinawa, Tohoku, Hokuriku, Shikoku, Setouchi & San'in and more, including lesser-known regions most guides skip), 15 photo-spot libraries, and 10 topical guides covering skiing, sake, museums & architecture, hands-on experiences, a ryokan guide for first-timers, hotel room types, onsen & tattoos, fireworks festivals, accessibility and traveller templates. Honest gaps: eastern Hokkaido is covered at anchor level, and Kagoshima's outlying islands are out of scope.
+43 libraries: 18 regional guides (Tokyo, Kyoto, Osaka, Hakone, the Fuji Five Lakes, the Izu Peninsula, Nagoya & Ise, Koyasan & Himeji, Hokkaido, Kyushu, Okinawa, Tohoku, Hokuriku, Shikoku, Setouchi & San'in and more, including lesser-known regions most guides skip), 15 photo-spot libraries, and 10 topical guides covering skiing, sake, museums & architecture, hands-on experiences, a ryokan guide for first-timers, hotel room types, onsen & tattoos, fireworks festivals, accessibility and traveller templates. Honest gaps: eastern Hokkaido is covered in full, and Kagoshima's outlying islands are out of scope.
 
 ## Sample
 
