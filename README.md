@@ -44,7 +44,7 @@ Complete itineraries are delivered as a designed PDF like this one: cover, daily
 
 ## How it works
 
-1. Buy and download the zip from Gumroad (48 Markdown files, v5.3.6).
+1. Buy and download the zip from Gumroad (48 Markdown files, v5.3.7).
 2. Load the files into your AI assistant as project knowledge / context (instructions for ChatGPT, Claude and Gemini are included in the pack's SKILL.md workflow).
 3. Answer its questions about dates, pace and interests — and get your itinerary PDF.
 
